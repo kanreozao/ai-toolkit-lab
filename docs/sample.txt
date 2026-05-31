@@ -1,0 +1,1 @@
+AI tools are becoming everyday utilities for creators, developers, and operators. The best tools are simple, fast, and focused on one job. A useful AI toolkit should help people write better prompts, summarize information, clean messy text, and generate project documentation. This repository demonstrates those ideas with a lightweight Python command line app.
